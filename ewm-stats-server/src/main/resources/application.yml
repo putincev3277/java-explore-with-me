@@ -1,0 +1,12 @@
+server:
+  port: 9090
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:6541/ewm-stats
+    username: stat
+    password: stat
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
